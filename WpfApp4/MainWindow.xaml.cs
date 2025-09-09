@@ -34,7 +34,7 @@ namespace WpfApp4
                 double c = double.Parse(txtC.Text);
                 double d = double.Parse(txtD.Text);
 
-                double result = (a * b - c) / (c * d);
+                double result = ((a/c)*(b/d))-((a * b - c) / (c * d));
                 rez.Content = result.ToString("");
             }
             catch
