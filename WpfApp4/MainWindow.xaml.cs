@@ -24,5 +24,23 @@ namespace WpfApp4
         {
             InitializeComponent();
         }
+
+        private void cliiic(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                double a = double.Parse(txtA.Text);
+                double b = double.Parse(txtB.Text);
+                double c = double.Parse(txtC.Text);
+                double d = double.Parse(txtD.Text);
+
+                double result = (a * b - c) / (c * d);
+                rez.Content = result.ToString("");
+            }
+            catch
+            {
+                rez.Content = "Ошибка!";
+            }
+        }
     }
 }

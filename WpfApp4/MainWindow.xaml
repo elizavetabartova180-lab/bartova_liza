@@ -7,6 +7,12 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-        
+        <TextBox   x:Name="txtA" HorizontalAlignment="Left" Margin="30,29,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="147" Height="46"/>
+        <TextBox x:Name="txtB" HorizontalAlignment="Left" Margin="30,98,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="147" Height="46"/>
+        <TextBox x:Name="txtC" HorizontalAlignment="Left" Margin="30,171,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="147" Height="46"/>
+        <Button Click="cliiic" Content="Button" HorizontalAlignment="Left" Height="45" Margin="30,336,0,0" VerticalAlignment="Top" Width="147"/>
+        <Label x:Name="rez" Content="Label" HorizontalAlignment="Left" Height="164" Margin="247,217,0,0" VerticalAlignment="Top" Width="244"/>
+        <TextBox x:Name="txtD" HorizontalAlignment="Left" Margin="30,253,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="147" Height="46"/>
+
     </Grid>
 </Window>
